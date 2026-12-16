@@ -56,4 +56,4 @@ Each doctor charges a fixed fee, so invalid or missing fees were filled using th
 Python, pandas, Google Colab
 
 ## Author
-Apedo Gideon, Data Science and Analytics student at UMAT. [LinkedIn](linkedin.com/in/gideon-apedo-aa3b5239a)
+Apedo Gideon, Data Science and Analytics student at UMAT. [LinkedIn](https://www.linkedin.com/in/gideon-apedo-aa3b5239a)
