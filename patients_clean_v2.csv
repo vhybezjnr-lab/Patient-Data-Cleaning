@@ -1,0 +1,19 @@
+PatientID,FullName,Gender,Age,Phone,Doctor,Status,Fee,PhoneValid,VisitDateClean,FeeValid,FeeMissing,PhoneShared,Fee_raw,FeeImputed
+1,Ama Mensah,F,34.0,0245656781,Dr. Adjei Israel,Completed,150.0,True,2026-11-27,True,False,True,150.0,False
+2,Esi Mensah,F,28.0,0245656781,Dr. Kwame Boateng,Scheduled,200.0,True,2026-12-15,True,False,True,200.0,False
+3,Kofi Boateng,M,45.0,0201234546,Dr. Ako Adjei,Scheduled,120.0,True,2026-12-05,True,False,False,120.0,False
+4,Eli Sedem,M,41.0,0555434216,Dr. Andrew Stephenson,Scheduled,300.0,True,2026-12-10,True,False,False,300.0,False
+6,,F,29.0,0546778123,Dr. Ako Adjei,Completed,120.0,True,2026-12-01,True,False,False,120.0,False
+7,Apedo Elikem,M,,12345,Dr. Kwame Boateng,Cancelled,200.0,False,,True,False,False,200.0,False
+8,Abena Owusu,F,,0277123456,Dr. Adjei Israel,Completed,150.0,True,2026-11-20,True,False,False,150.0,False
+9,Yaw Asante,M,52.0,0244998877,Dr. Nhyira Antwi,Completed,250.0,True,2026-11-22,True,False,False,250.0,False
+10,Akosua Frimpong,F,,0501234567,Dr. Ako Adjei,No-show,120.0,True,2026-12-03,True,False,False,120.0,False
+11,Kwabena Darko,M,37.0,0209876543,Dr. Nhyira Antwi,Completed,250.0,True,2026-11-22,True,False,False,250.0,False
+12,Efua Quansah,F,31.0,0245656781,Dr. Kwame Boateng,Scheduled,200.0,True,2026-12-12,True,False,True,200.0,False
+13,Nana Yeboah,M,60.0,0261122334,Dr. Adjei Israel,Scheduled,150.0,True,2026-12-08,False,True,False,,True
+14,Adwoa Sarpong,F,26.0,0245551212,Dr. Andrew Stephenson,Completed,300.0,True,2026-11-30,True,False,False,300.0,False
+16,Selorm Agbo,M,19.0,0554445556,Dr. Ako Adjei,Scheduled,120.0,True,2026-12-15,True,False,False,120.0,False
+17,Gifty Ofori,F,44.0,0243332221,Dr. Kwame Boateng,Scheduled,200.0,True,,True,False,False,200.0,False
+18,Samuel Tetteh,M,38.0,0508889990,Dr. Nhyira Antwi,Completed,250.0,True,2026-12-02,False,False,False,,True
+19,Mavis Annan,F,29.0,02456,Dr. Andrew Stephenson,Scheduled,300.0,False,2026-12-09,True,False,False,300.0,False
+20,Joseph Kuffour,M,55.0,0271010101,Dr. Adjei Israel,Completed,150.0,True,2026-12-06,False,False,False,,True

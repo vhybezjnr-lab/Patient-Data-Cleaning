@@ -1,0 +1,21 @@
+PatientID,FullName,Gender,Age,Phone,VisitDate,Doctor,Status,Fee
+1,Ama Mensah,F,34,0245656781,2026-11-27,Dr. Adjei Israel,Completed,150
+2,esi mensah ,Female,28,024 565 6781,15/12/2026,Dr. Kwame Boateng,Scheduled,200
+3,Kofi  Boateng,M,45,+233201234546,2026-12-05,Dr. Ako Adjei,Scheduled,120
+4,ELI SEDEM,male,41,0555434216,2026-12-10,Dr. Andrew Stephenson,scheduled,300
+5,ELI SEDEM,male,41,0555434216,2026-12-10,Dr. Andrew Stephenson,scheduled,300
+6,,F,29,0546778123,2026-12-01,Dr. Ako Adjei,Completed,120
+7,Apedo Elikem,M,250,12345,not known,Dr. Kwame Boateng,Cancelled,200
+8,Abena Owusu,F,-5,0277123456,2026-11-20,Dr. Adjei Israel,Completed,150
+9,Yaw Asante,M,52,0244 998 877,2026/11/22,Dr. Nhyira Antwi,Completed,GHS 250
+10,Akosua Frimpong,Female,,0501234567,2026-12-03,Dr. Ako Adjei,No-show,120
+11,Kwabena Darko,M,37,0209876543,22-11-2026,Dr. Nhyira Antwi,Completed,250
+12,Efua Quansah,f,31,0245656781,2026-12-12,Dr. Kwame Boateng,Scheduled,200
+13,Nana Yeboah,M,60,0261122334,2026-12-08,Dr. Adjei Israel,Scheduled,
+14,Adwoa Sarpong,F,26,+233 24 555 1212,2026-11-30,Dr. Andrew Stephenson,Completed,300
+15,kofi boateng,M,45,0201234546,2026-12-05,Dr. Ako Adjei,Scheduled,120
+16,Selorm Agbo,M,19,0554445556,2026-12-15,Dr. Ako Adjei,Schedulled,120
+17,Gifty Ofori,F,44,0243332221,2026-13-01,Dr. Kwame Boateng,Scheduled,200
+18,Samuel Tetteh,M,38,0508889990,2026-12-02,Dr. Nhyira Antwi,Completed,-250
+19,Mavis Annan,F,29,02456,2026-12-09,Dr. Andrew Stephenson,Scheduled,300
+20,Joseph Kuffour,M,55,0271010101,2026-12-06,Dr. Adjei Israel,Completed,15000
